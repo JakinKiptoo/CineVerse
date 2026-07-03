@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse | Book Tickets</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">🎬 CineVerse Lounge</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Now Showing</a></li>
+            <li><a href="booking.html" class="active">Book Tickets</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="form-wrapper">
+            <h1 class="page-title">Reserve Your Seats</h1>
+            <p class="subtitle">Select your movie, screening day, and ticket quantity below.</p>
+
+            <form action="#" method="POST" class="styled-form">
+                <!-- Input 1: Text -->
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Jane Doe" required>
+                </div>
+
+                <!-- Input 2: Email -->
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="jane.doe@example.com" required>
+                </div>
+
+                <!-- Input 3: Select Movie Dropdown -->
+                <div class="form-group">
+                    <label for="movie">Select Movie</label>
+                    <select id="movie" name="movie" required>
+                        <option value="">-- Choose a Feature --</option>
+                        <option value="interstellar">Interstellar Voyage</option>
+                        <option value="tokyo">Shadows in Tokyo</option>
+                        <option value="kingdom">The Lost Kingdom</option>
+                    </select>
+                </div>
+
+                <!-- Input 4: Date -->
+                <div class="form-group">
+                    <label for="showdate">Show Date</label>
+                    <input type="date" id="showdate" name="showdate" required>
+                </div>
+
+                <!-- Input 5: Number -->
+                <div class="form-group">
+                    <label for="tickets">Number of Tickets</label>
+                    <input type="number" id="tickets" name="tickets" min="1" max="8" value="1" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Confirm & Book Seats</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The CineVerse Lounge. Built for Web Dev Class Lab.</p>
+    </footer>
+
+</body>
+</html>

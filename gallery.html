@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse | Now Showing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-logo">🎬 CineVerse Lounge</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html" class="active">Now Showing</a></li>
+            <li><a href="booking.html">Book Tickets</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">Now Showing</h1>
+        <p class="subtitle">Hover over a poster block to view showtimes and feature details!</p>
+
+        <!-- Flip Card Gallery Container -->
+        <div class="gallery-grid">
+            
+            <!-- Card 1 -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=500" alt="Sci-Fi Movie">
+                        <div class="img-caption">Interstellar Voyage</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Interstellar Voyage</h3>
+                        <p class="genre-tag">Sci-Fi / Adventure</p>
+                        <p>A team of bold explorers travel through a newly discovered wormhole to map the far reaches of space.</p>
+                        <span class="runtime">Duration: 2h 45m</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?w=500" alt="Noir/Thriller Movie">
+                        <div class="img-caption">Shadows in Tokyo</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Shadows in Tokyo</h3>
+                        <p class="genre-tag">Mystery / Thriller</p>
+                        <p>A brilliant detective unravels a high-stakes cyber security conspiracy running deep through neon corridors.</p>
+                        <span class="runtime">Duration: 1h 58m</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500" alt="Fantasy Movie">
+                        <div class="img-caption">The Lost Kingdom</div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>The Lost Kingdom</h3>
+                        <p class="genre-tag">Fantasy / Action</p>
+                        <p>An ancient hidden empire resurfaces, forcing rival factions to unite to protect earth's core resources.</p>
+                        <span class="runtime">Duration: 2h 15m</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The CineVerse Lounge. Built for Web Dev Class Lab.</p>
+    </footer>
+
+</body>
+</html>
