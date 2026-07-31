@@ -25,7 +25,7 @@
             <h1 class="page-title">Reserve Your Seats</h1>
             <p class="subtitle">Select your movie, screening day, and ticket quantity below.</p>
 
-            <form action="#" method="POST" class="styled-form">
+            <form class="styled-form" onsubmit="return validateForm()">
                 <!-- Input 1: Text -->
                 <div class="form-group">
                     <label for="fullname">Full Name</label>
@@ -60,15 +60,29 @@
                     <label for="tickets">Number of Tickets</label>
                     <input type="number" id="tickets" name="tickets" min="1" max="8" value="1" required>
                 </div>
-
+                <p id="errorMessage" class="error"></p>
                 <button type="submit" class="submit-btn">Confirm & Book Seats</button>
             </form>
+            <button type="button" onclick="toggleInfo()">
+                Show Cinema Rules
+            </button>
+            <div id="extraInfo" style="display:none; margin-top:15px;">
+                <p>🍿 Children receive free popcorn.</p>
+                <p>🎥 Please arrive 15 minutes before showtime.</p>
+                <p>📵 Phones must be switched to silent.</p>
+            </div>
+
+            <br><br>
+            
+            <button type="button" onclick="changeHeadingColour()">
+                Highlight Title
+            </button>
         </div>
     </main>
 
     <footer>
         <p>&copy; 2026 The CineVerse Lounge. Built for Web Dev Class Lab.</p>
     </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
